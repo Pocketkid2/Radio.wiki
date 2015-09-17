@@ -1,1 +1,22 @@
 Welcome to the Radio wiki!
+
+# Commands
+| Command | Description | Needed permission |
+| ------- | ----------- | ----------------- |
+| `/radio give <tier>` | Gives you a radio with the tier specified | `radio.give` |
+| `/radio frequency <3 digits>` | Sets the radio in your hand to the frequency specified by the 3 digits | `radio.use` |
+| `/radio broadcast <message>` | Broadcasts the given message to all users in range with a similar radio frequency | `radio.use` |
+| `/radio on` | Turns on the radio in your hand | `radio.use` |
+| `/radio off` | Turns off the radio in your hand | `radio.use` |
+
+# Permissions
+| Permission | Description | Default (No perms) |
+| ---------- | ----------- | ------------------ |
+| `radio.use` | Lets you use most features | everyone |
+| `radio.give` | Allows you to give yourself a radio using the command | Only Ops |
+
+# Configuration
+| Config Entry | Type | Description and Usage |
+| ------------ | ---- | --------------------- |
+| `broadcast-format` | String | The format for displaying radio chat messages |
+| `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
