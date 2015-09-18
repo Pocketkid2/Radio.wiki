@@ -22,4 +22,5 @@ Welcome to the Radio wiki!
 | `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
 
 # Todo
-* Put stuff here
+* Add GUI to control radios
+* radio interaction with ships
