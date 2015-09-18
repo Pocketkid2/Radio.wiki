@@ -20,3 +20,6 @@ Welcome to the Radio wiki!
 | ------------ | ---- | --------------------- |
 | `broadcast-format` | String | The format for displaying radio chat messages |
 | `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
+
+# Todo
+* Put stuff here
