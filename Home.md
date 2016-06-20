@@ -24,3 +24,4 @@ Welcome to the Radio wiki!
 # Todo
 * Add GUI to control radios
 * radio interaction with ships
+* radio towers to increase the range of the portable radios and broadcast messages from radio towers
