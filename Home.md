@@ -22,12 +22,12 @@ Welcome to the Radio wiki!
 | `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
 
 # Crafting
-| Tier 1 Radio |
-![](http://imgur.com/a/YJG96)
-| Tier 2 Radio |
-![](http://imgur.com/ZSStyi2)
-| Tier 3 Radio |
-![](http://imgur.com/eAzfqSv)
+* Tier 1 Radio
+![]([img]http://i.imgur.com/goeEk3j.png[/img])
+* Tier 2 Radio
+![]([img]http://i.imgur.com/ZSStyi2.png[/img])
+* Tier 3 Radio
+![]([img]http://i.imgur.com/eAzfqSv.png[/img])
 
 # Todo
 * Add GUI to control radios
