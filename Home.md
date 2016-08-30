@@ -21,13 +21,13 @@ Welcome to the Radio wiki!
 | `broadcast-format` | String | The format for displaying radio chat messages |
 | `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
 
-# Crafting
+# Crafting and Default Ranges (range can be changed in config)
 * Tier 1 Radio
-![](http://i.imgur.com/goeEk3j.png)
+![Tier 1 Radio Range:1000](http://i.imgur.com/goeEk3j.png)
 * Tier 2 Radio
-![](http://i.imgur.com/ZSStyi2.png)
+![Tier 2 Radio Range:3000](http://i.imgur.com/ZSStyi2.png)
 * Tier 3 Radio
-![](http://i.imgur.com/eAzfqSv.png)
+![Tier 3 Radio Range:10000](http://i.imgur.com/eAzfqSv.png)
 
 # Todo
 * Add GUI to control radios
