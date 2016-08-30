@@ -22,11 +22,11 @@ Welcome to the Radio wiki!
 | `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
 
 # Crafting and Default Ranges (range can be changed in config)
-* Tier 1 Radio
+* Tier 1 Radio Range:1000
 ![Tier 1 Radio Range:1000](http://i.imgur.com/goeEk3j.png)
-* Tier 2 Radio
+* Tier 2 Radio Range:3000
 ![Tier 2 Radio Range:3000](http://i.imgur.com/ZSStyi2.png)
-* Tier 3 Radio
+* Tier 3 Radio Range:10000
 ![Tier 3 Radio Range:10000](http://i.imgur.com/eAzfqSv.png)
 
 # Todo
