@@ -21,6 +21,14 @@ Welcome to the Radio wiki!
 | `broadcast-format` | String | The format for displaying radio chat messages |
 | `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
 
+# Crafting
+| Tier 1 Radio |
+![](http://imgur.com/a/YJG96)
+| Tier 2 Radio |
+![](http://imgur.com/ZSStyi2)
+| Tier 3 Radio |
+![](http://imgur.com/eAzfqSv)
+
 # Todo
 * Add GUI to control radios
 * radio interaction with ships
