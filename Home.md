@@ -23,11 +23,11 @@ Welcome to the Radio wiki!
 
 # Crafting
 * Tier 1 Radio
-![]([img]http://i.imgur.com/goeEk3j.png[/img])
+![](http://i.imgur.com/goeEk3j.png)
 * Tier 2 Radio
-![]([img]http://i.imgur.com/ZSStyi2.png[/img])
+![](http://i.imgur.com/ZSStyi2.png)
 * Tier 3 Radio
-![]([img]http://i.imgur.com/eAzfqSv.png[/img])
+![](http://i.imgur.com/eAzfqSv.png)
 
 # Todo
 * Add GUI to control radios
