@@ -16,11 +16,20 @@ Welcome to the Radio wiki!
 | `radio.give` | Allows you to give yourself a radio using the command | Only Ops |
 
 # Configuration
-| Config Entry | Type | Description and Usage |
-| ------------ | ---- | --------------------- |
-| `broadcast-format` | String | The format for displaying radio chat messages |
-| `radios` | `Map of Integers` | The list of tier numbers and their respecting radius's (Must be in tier order) |
-
+    # List of radio tiers and their respective radiuses
+    radiuses:
+        # Format is tier: radius
+        1: 1000
+        2: 3000
+        3: 10000
+        
+    # List of radio tiers and their respective colors
+    colors:
+        # Format is tier: COLOR_NAME
+        1: YELLOW
+        2: LIGHT_PURPLE
+        3: RED
+    
 # Crafting and Default Ranges (range can be changed in config)
 * Tier 1 Radio Range:1000
 ![Tier 1 Radio Range:1000](http://i.imgur.com/goeEk3j.png)
