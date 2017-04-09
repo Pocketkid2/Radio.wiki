@@ -33,9 +33,9 @@ Welcome to the Radio wiki!
 # Crafting and Default Ranges (range can be changed in config)
 * Tier 1 Radio Range:1000
 ![Tier 1 Radio Range:1000](http://i.imgur.com/goeEk3j.png)
-* Tier 2 Radio Range:3000
+* Tier 2 Radio Range:3000 Note: use a tier 1 radio and not a lamp to craft
 ![Tier 2 Radio Range:3000](http://i.imgur.com/ZSStyi2.png)
-* Tier 3 Radio Range:10000
+* Tier 3 Radio Range:10000 Note: use a tier 2 radio and not a lamp to craft
 ![Tier 3 Radio Range:10000](http://i.imgur.com/eAzfqSv.png)
 
 # Todo
